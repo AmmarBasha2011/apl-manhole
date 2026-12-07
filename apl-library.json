@@ -1,0 +1,20 @@
+{
+  "name": "manhole",
+  "package": "manhole",
+  "version": "1.0.0",
+  "title": "مكتبة manhole — مكتبة manhole للغة APL للغة APL",
+  "description": "مكتبة manhole للغة APL. كلمات عربية للغة APL تلف حزمة manhole.",
+  "entry": "manhole_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "manhole"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "manhole"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-manhole"
+}

@@ -3,7 +3,7 @@
  "package": "manhole",
  "version": "1.0.0",
  "title": "مكتبة manhole للغة APL",
- "description": "مكتبة manhole للغة APL. كلمات عربية للغة APL تلف حزمة manhole.",
+ "description": "خدمة تنقيح داخلية عبر مقبس يونكس بأسماء عربية: فحص بيانات الدخول وتثبيتها.",
  "entry": "manhole_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
